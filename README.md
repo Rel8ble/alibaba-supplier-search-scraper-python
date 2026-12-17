@@ -37,7 +37,7 @@ run = client.actor("rel8ble/alibaba-supplier-search-scraper").call(run_input={
     # "minRating": "4.5",
 })
 
-for s in client.dataset(run["defaultDatasetId"]).iterate_items():
+for s in client.dataset(run.default_dataset_id).iterate_items():
     if "supplierId" not in s:
         continue
     print(s["rank"], s["supplierName"], "|", "/".join(s["businessType"]),
