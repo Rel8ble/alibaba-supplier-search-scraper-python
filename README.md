@@ -4,7 +4,7 @@ Alibaba supplier search API example for Python and Node: turn a product keyword 
 
 It calls the [Alibaba Supplier Search Scraper](https://apify.com/rel8ble/alibaba-supplier-search-scraper) actor on Apify through the official `apify-client`. Plain HTTP on Alibaba's side, no browser, no Alibaba login.
 
-> Disclosure: I built this actor; it's a paid tool on Apify ($0.60 per 1,000 suppliers, no start fee). The Apify free plan's monthly credit covers about 8,300 suppliers.
+> Disclosure: I built this actor; it's a paid tool on Apify ($1.08 per 1,000 suppliers, no start fee). The Apify free plan's monthly credit covers about 8,300 suppliers.
 
 Walkthrough article: [Manufacturer, trader or a badminton shop? Scoring the suppliers behind an Alibaba search with Python](https://dev.to/rel8ble/manufacturer-trader-or-a-badminton-shop-scoring-the-suppliers-behind-an-alibaba-search-with-python-3aj3)
 
